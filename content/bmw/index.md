@@ -1,5 +1,6 @@
 ---
 title: BMW
+date: 2026-11-02
 ---
 Notes on BMW: models, history, and the cars I love, including my own 2016 440i Gran Coupe. This section starts with the 4 Series and works out to BMW's performance history and engines.
 

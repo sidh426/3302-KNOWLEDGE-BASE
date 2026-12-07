@@ -1,5 +1,6 @@
 ---
 title: BMW 4 Series Overview
+date: 2026-11-16
 ---
 ![[assets/440i-gran-coupe.jpg|My 2016 BMW 440i Gran Coupe in Mineral Grey Metallic, parked at the end of a long tree-lined drive in Houston with the rear door open]]
 
@@ -33,3 +34,5 @@ The Gran Coupe doesn't have the pure looks of the two-door, but it gives me the 
 
 - If you want to know how the performance side of BMW works, read [[m-division|BMW M Division and Performance Models]].
 - To see what it takes to keep a car like this going, read [[maintenance-and-ownership|Maintaining My 440i]].
+
+Back to the [[bmw/index|BMW]] section. Sources are listed in [[references]].

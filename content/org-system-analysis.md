@@ -1,5 +1,6 @@
 ---
 title: Organizing System Analysis - Wikipedia's Car Articles
+date: 2026-11-23
 ---
 
 # Organizing System Analysis: Wikipedia's Car Articles
@@ -90,3 +91,11 @@ Wikipedia's car articles combine a clear hierarchy with flexible, category-based
 - Wikipedia. (n.d.). *BMW 4 Series*. https://en.wikipedia.org/wiki/BMW_4_Series
 - Wikipedia. (n.d.). *BMW 4 Series (F32)*. https://en.wikipedia.org/wiki/BMW_4_Series_(F32)
 - Wikipedia. (n.d.). *BMW 4 Series (G22)*. https://en.wikipedia.org/wiki/BMW_4_Series_(G22)
+
+---
+
+## Related pages
+
+- [[bmw/4-series-overview|BMW 4 Series Overview]], my own page on the car used as the example here.
+- [[bmw/4-series-generations|4 Series Generations and Chassis Codes]]
+- Back to the [[index|home page]] or see all [[references]].

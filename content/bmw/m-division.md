@@ -1,5 +1,6 @@
 ---
 title: BMW M Division and Performance Models
+date: 2026-11-16
 ---
 ## Where M came from
 
@@ -30,3 +31,5 @@ BMW uses the "M" badge in several ways, and the difference matters when you shop
 #### Why this matters to me
 
 My 440i sits below the M cars, but it shares its F-series family with the F82 M4, so I like following how the performance versions developed. BMW's long rivalry with Porsche's sports cars, which I cover in [[porsche/index|Porsche]], is a big part of why M kept pushing performance forward. For a look at the engines that powered all of this, see [[engines-n54-n55-b58|BMW Turbo Inline-6 Engines]].
+
+Back to the [[bmw/index|BMW]] section. Sources are listed in [[references]].

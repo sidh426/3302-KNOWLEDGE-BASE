@@ -1,5 +1,6 @@
 ---
 title: 4 Series Generations and Chassis Codes
+date: 2026-11-16
 ---
 ## How to read a chassis code
 
@@ -38,3 +39,5 @@ BMW launched the redesigned 4 Series coupe in 2020, along with the G23 convertib
 4. 2020–2021: the G22 generation arrives, including the G82 M4.
 
 For the performance side of this family tree, see [[m-division|BMW M Division and Performance Models]], and for my own car, start at [[4-series-overview|BMW 4 Series Overview]].
+
+Back to the [[bmw/index|BMW]] section. Sources are listed in [[references]].

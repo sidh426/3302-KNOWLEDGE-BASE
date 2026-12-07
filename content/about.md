@@ -1,5 +1,6 @@
 ---
 title: About
+date: 2026-10-26
 ---
 ## About Me
 
@@ -15,4 +16,4 @@ I worked as an IT intern at Harris Health, where I worked with project managemen
 
 This knowledge base is about cars: sports cars, BMW and Porsche (my favorite brands), and JDM cars. I enjoy following new and upcoming models as well as the cars from the late 2000s and 2010s, the era I grew up in.
 
-Back to the [[index|home page]].
+Start with the [[bmw/4-series-overview|page about my car]], or go back to the [[index|home page]].

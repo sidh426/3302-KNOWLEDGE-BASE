@@ -1,5 +1,6 @@
 ---
 title: BMW Turbo Inline-6 Engines (N54, N55, B58)
+date: 2026-11-16
 ---
 ## Why these engines matter
 
@@ -30,3 +31,5 @@ The B58 is the N55's successor and keeps the same layout, but it was designed wi
 ## Where to read more
 
 I wrote about the later high-performance versions of these engines in [[m-division|BMW M Division and Performance Models]], and about what keeping one running looks like in [[maintenance-and-ownership|Maintaining My 440i]].
+
+Back to the [[bmw/index|BMW]] section. Sources are listed in [[references]].

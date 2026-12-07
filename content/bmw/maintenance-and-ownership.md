@@ -1,5 +1,6 @@
 ---
 title: Maintaining My 440i
+date: 2026-11-16
 ---
 ## Living with one car for years
 
@@ -28,3 +29,5 @@ Somewhere around 60,000 to 70,000 miles my AC condenser failed. This is a bigger
 ### Related reading
 
 The engine that all of this maintenance supports is covered in [[engines-n54-n55-b58|BMW Turbo Inline-6 Engines]], and the broader topic is on the [[ownership-and-maintenance/index|Ownership and Maintenance]] page.
+
+Back to the [[bmw/index|BMW]] section. Sources are listed in [[references]].
